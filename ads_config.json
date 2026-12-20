@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated_at": "2026-11-18T10:42:13.167Z",
+  "updated_at": "2026-12-20T07:28:00.275Z",
   "interstitial_9_16": {
-    "enabled": true,
+    "enabled": false,
     "use_default_sponsor_placeholder": false,
     "image_url": "https://cdn.jsdelivr.net/gh/amirmahdi-rahmani/persian-tuner-ads-@main/ads/fullscreen_1794998531467.jpg",
     "click_url": "https://cafebazaar.ir/app/KetabNama.amr12",
