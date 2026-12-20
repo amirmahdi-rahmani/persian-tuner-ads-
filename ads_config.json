@@ -1,17 +1,20 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T07:28:00.275Z",
+  "updated_at": "2026-12-20T09:52:45.703Z",
   "interstitial_9_16": {
-    "enabled": false,
+    "enabled": true,
     "use_default_sponsor_placeholder": false,
     "image_url": "https://cdn.jsdelivr.net/gh/amirmahdi-rahmani/persian-tuner-ads-@main/ads/fullscreen_1794998531467.jpg",
-    "click_url": "https://cafebazaar.ir/app/KetabNama.amr12",
+    "click_url": "market://details?id=KetabNama.amr12",
+    "market_package": "KetabNama.amr12",
+    "web_url": "",
     "title": "محل تبلیغ شما",
     "subtitle": "",
-    "button_text": "دانلود از بازار",
+    "button_text": "دانلود برنامه",
     "show_bottom_button": true,
-    "skip_delay_seconds": 12,
-    "scale_mode": "crop"
+    "skip_delay_seconds": 3,
+    "scale_mode": "crop",
+    "expires_at_ms": 1798365165595
   },
   "bottom_banner": {
     "enabled": true,
@@ -23,5 +26,5 @@
     "subtitle": "برای سفارش تبلیغ در تلگرام کلیک کنید",
     "button_text": "مشاهده"
   },
-  "pending_bot_mode": "fullscreen"
+  "pending_bot_mode": ""
 }
